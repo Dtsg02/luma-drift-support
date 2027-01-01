@@ -12,7 +12,7 @@ Your scores, progression, stars, unlocks and preferences are stored locally. Del
 
 ## Purchases
 
-Apple handles payments. The game asks the App Store for product prices and verifies purchases on your device to provide or restore access. If you choose Share purchase status, you can send the build number, product identifiers, prices and receipt status to a recipient you choose. This report excludes account and transaction numbers. The developer does not receive your card details. Restoring a purchase does not restore local game progress. See [Apple’s privacy policy](https://www.apple.com/legal/privacy/) for Apple’s practices.
+Apple handles payments. The game asks the App Store for product prices and verifies purchases on your device to provide or restore access. If you choose Share purchase status, you can send the build number, product identifiers, prices and receipt status to a recipient you choose. This report excludes account and transaction numbers. The developer does not receive your card details. The game keeps a record of delivered shell transactions locally to prevent duplicate credits. Restore applies to permanent purchases and does not restore shells or local game progress. See [Apple’s privacy policy](https://www.apple.com/legal/privacy/) for Apple’s practices.
 
 ## Contacting support
 
