@@ -8,33 +8,31 @@ Need help? [Email Daniel](mailto:danielturzaapple@gmail.com) with your iPhone mo
 
 Hold anywhere and push the joystick to swim. Release to stop. Flick past the ring and lift to dash. Dash into pink shots for rapid fire. Dodge the sniper’s pink line and the puffer’s yellow charge. Broods split into hunters. Mines flash before firing in a ring.
 
-## Expeditions
+## Endless expeditions
 
-Tap Play to start in the Red shoals as Skirmisher. Your class bonuses are chosen automatically. To choose your own class, path, bonuses and starting route, tap Customize run. Win three sectors in one run. Each passage grants a power and changes the enemies you face. Stay alive, defeat enemies and collect stars to fill the level bar. Picking one evolution locks the other for this run. Pause to inspect your build.
+Tap Play to start an endless dive. At level-up, build around your weapon or change weapons and keep the previous one as a sidearm. Open Arsenal on the home screen to compare combinations. In combat, pause to inspect your build.
 
-When you choose a route, one option bears a crown. Pick it to hunt an elite for 16 seconds. Match its weakness to deal double damage. Leave the orange zones before they flash or hit the damage target to interrupt the attack. Defeating an elite earns 20 stars and an extra redraw for the current run. If it escapes, you can still finish the sector.
+Each Guardian has different warning patterns. Look for a safe opening between attacks. Most casts cannot be interrupted. When an interrupt window appears, concentrate damage before it closes. After a clear, bank your bonus stars or carry them into the next sector. If you lose, the unbanked bonus is gone.
 
-The first sector in Play skips timed trials. Routes you pick can include an optional trial. Complete the same trial three times and ten times to improve its rewards. After the first two bosses, choose a route to fuse two of your powers. Discovering 12 different fusions earns an additional starting redraw.
+## Wild allies and the Dive log
 
-## Expedition depths
+In Build 29, look for a pair of mint bubbles during quieter sectors. Swim into one to recruit that swimmer for up to eight seconds. Pip shields you, Maru clears nearby shots, Bell chills enemies, Reef fires seekers, Aster speeds up attacks and Nyx refreshes your dash. Every ally is free. Wearing its appearance is purely cosmetic.
 
-Choose a depth above the class list. Win all three sectors with any class to unlock the next depth. Higher depths keep the rules from earlier ones. Return to any unlocked depth for free. Each class can earn a first-clear bonus at each of the eight depths. The gold flags show your clears. Your best score is tracked separately for each depth.
+Tap Dive log on the home screen to see personal records, Guardian seals and weekly goals. Beat four Guardians in endless play and complete the extra objective to earn three shells automatically. The weekly goals refresh Monday at 00:00 UTC. Your permanent collection stays with you.
 
-## Workshop
+## Workshop and Reef
 
-Spend earned stars to learn a passive bonus, then follow the lines to unlock sigils. Each sigil pairs an event with an effect. Pick Loadout to equip two sigils from different disciplines. You can swap them for free. Colors use lifetime stars, so spending stars keeps your Reef unlocks.
+Spend stars and elemental shards in the Workshop. Firefish drop Ember shards, glacier crabs drop Frost and storm eels drop Storm. Tap the magnifying glass to look up combinations, jump to a depth or search by name. Follow a line from a learned upgrade to progress. Learning one branch leaves the others available.
 
-At a level-up, tap Sigils and choose a trigger to compare three forms and their cooldowns. Choosing one is free for that expedition. To start future expeditions with an alternate form, select a learned sigil in the tech tree, tap Choose form and spend 225 earned stars. You can switch between learned forms for free. Each form belongs to one trigger and effect pair.
+In Reef, try a crest, swimmer or Signature effect. Earn shells from Guardians and pursuits. The game saves progress on this device. Deleting the app can erase that progress.
 
-## Choosing a path
+## Shop and Restore
 
-Choose a discipline in the tech tree and open its 24 steps. Preview a starting style, then follow either fork. Tap an earlier step to try another route. Learn purchases one move at a time with stars. Equip a matching sigil in Loadout to use the path. Switching between learned paths is free.
+The game is free to play offline, with no ads or subscriptions. All paid benefits can also be earned through play. Each purchase is a permanent unlock. Navigator’s Compass adds two starting redraws and Prism doubles enemy shard drops. Aurora doubles expedition stars, rank XP and class mastery and adds 50% bonus points. Your base high score and in-run leveling stay unchanged.
 
-## Aurora Pack
+Open Shop and tap the receipt icon to see prices and unlocks. A pending order or an owned item may hide a purchase option. Signature Studio contains all three individual effects. Buying a single effect prevents buying the overlapping bundle.
 
-This optional one-time purchase doubles expedition stars, rank XP and class mastery at the end of each run and adds 50% to result points. Best scores use base points. In-run leveling, Daily Hunt and adventures are unchanged. You also get a prismatic wake and early access to Aurora and Solaris. They unlock for free at ranks 25 and 32.
-
-Connect to the App Store using the same Apple Account, open Workshop, choose 2× Boost or Aurora and tap Restore purchases. Apple handles payments. Restoring the pack does not restore your local progress.
+If a purchase is missing, connect to the App Store with the same Apple Account and tap Restore in Shop. Restore recovers purchased items. Local game progress is separate. If you need help, you can share purchase status from the receipt screen. The report excludes account details and transaction numbers.
 
 ## Side adventures
 
@@ -45,3 +43,4 @@ Clear each Voyage objective to open the next dive. Keep four hearts and complete
 Stars and scores stay on your device and may be lost when the game is deleted.
 
 Email [danielturzaapple@gmail.com](mailto:danielturzaapple@gmail.com) for help.
+
